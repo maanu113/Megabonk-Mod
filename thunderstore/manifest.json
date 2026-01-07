@@ -1,0 +1,9 @@
+{
+  "name": "DetailedRunStats",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Displays all player stats on the death/end-of-run screen as a 4th column. Shows defensive, offensive, utility, movement, economy, and spawning stats.",
+  "dependencies": [
+    "BepInEx-BepInExPack_IL2CPP-6.0.738"
+  ]
+}

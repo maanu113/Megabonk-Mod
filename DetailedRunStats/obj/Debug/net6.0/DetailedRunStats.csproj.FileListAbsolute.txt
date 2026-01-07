@@ -1,0 +1,12 @@
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\obj\Debug\net6.0\DetailedRunStats.csproj.AssemblyReference.cache
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\obj\Debug\net6.0\DetailedRunStats.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\obj\Debug\net6.0\DetailedRunStats.AssemblyInfoInputs.cache
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\obj\Debug\net6.0\DetailedRunStats.AssemblyInfo.cs
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\obj\Debug\net6.0\DetailedRunStats.csproj.CoreCompileInputs.cache
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\bin\Debug\net6.0\DetailedRunStats.deps.json
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\bin\Debug\net6.0\DetailedRunStats.dll
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\bin\Debug\net6.0\DetailedRunStats.pdb
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\obj\Debug\net6.0\DetailedRunStats.dll
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\obj\Debug\net6.0\refint\DetailedRunStats.dll
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\obj\Debug\net6.0\DetailedRunStats.pdb
+C:\Users\ms-mz\Documents\Megabonk-Mod\DetailedRunStats\obj\Debug\net6.0\ref\DetailedRunStats.dll
